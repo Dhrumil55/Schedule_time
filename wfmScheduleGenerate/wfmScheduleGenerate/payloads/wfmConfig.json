@@ -1,0 +1,71 @@
+{
+    "customerId": "4634432862",
+    "wfmConfigId": "c1",
+    "adherenceRecalculationAllowedPastDays": "60",
+    "channel": [
+        "voice"
+    ],
+    "configId": "6eb8d590-00b6-400e-9cd6-62e90c0aef1f",
+    "createdBy": "Operations",
+    "createdTimestamp": "2023-05-18 05:24:33.762619",
+    "cxCenterName": "Edcor",
+    "cxTimezone": "America/New_York",
+    "dataPullConfig": "v2",
+    "datasetJob": "enabled",
+    "days": "365",
+    "features": {
+        "holiday": "US"
+    },
+    "forecastDimension": [
+        "item_id",
+        "channel"
+    ],
+    "forecastHorizon": "2100",
+    "forecastTypes": [
+        "0.5",
+        "0.9",
+        "0.6",
+        "0.7",
+        "0.8"
+    ],
+    "ingestionJob": "disabled",
+    "interval": "15m",
+    "isNotification": false,
+    "model": "auto",
+    "notificationSettings": {
+        "agents": {
+            "schedule": false
+        },
+        "workplanner": {
+            "forecast": false,
+            "schedule": false
+        }
+    },
+    "platformId": "2",
+    "platformName": "Amazon Connect",
+    "predictorJob": "enabled",
+    "queue_ids": {
+        "BasicQueue": "da5cbac6-c305-4a2a-b471-3401249f6209",
+        "Callback": "2af91d33-bab6-4456-bc2b-56f3676fb844",
+        "Client-Line": "ada0360d-3d67-499d-bbc6-6d0685f2abea",
+        "Freedom-Loan-LRAP": "4f9fd7d8-73b0-480c-8af0-c619b32b9109",
+        "Help-And-Escalation-Line": "872d3f28-2a70-46a3-8451-54a606e9dabe",
+        "Sarbanes-Oxley-SOX": "43ad9c46-80ed-4583-a836-c24bda53aa46",
+        "School-Line": "3af2e6ba-4397-449b-9774-310777947d43",
+        "Supervisor-Line": "968e4259-2dc3-49ae-b709-08c2d2ff5974",
+        "TAP Marketing Demo": "79d3e056-7e7b-4af6-a814-a4ffcd496cf1",
+        "TAP-Group-A": "37a7c08d-2214-424f-a0ce-262c763b6a57",
+        "TAP-Group-B": "5e1a5a11-78f7-415e-9db1-390e581b55b3",
+        "TAP-Group-C": "363ae04a-acf6-4415-a71e-2fdc67cf749a",
+        "TAP-Group-D": "c22e382d-14dd-4d50-8afd-2ac620eec615"
+    },
+    "retrainFreq": "* * * * 6",
+    "status": "enabled",
+    "target": [
+        "aht",
+        "callvolume"
+    ],
+    "term": "short",
+    "updatedBy": "Operations",
+    "updatedTimestamp": "2023-09-15 10:27:50.146860"
+}

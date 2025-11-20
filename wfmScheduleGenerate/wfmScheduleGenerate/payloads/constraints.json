@@ -1,0 +1,37 @@
+{
+	"comment1": "see https://bit.ly/3VFHHAc for Rules in WFM on confluence",
+	"comment2": "this was manually created by KS from Michael Stringer's algo",
+	"constraints": [
+		"solve_time": "60 * 60 * 5",
+		"num_employees": "20",
+		"num_weeks": "2",
+		"shifts": "['O', 'S1', 'S2', 'S3']",
+		"task": "['Off', 'Short_break', 'On_queue', 'Training', 'Meal_break', 'Unassigned']",
+		"min_hours_a_day": "6",
+		"max_hours_a_day": "10",
+		"ideal_hours_a_day": "8",
+		"working_hours_per_day_min": "6",
+		"working_hours_per_day_max": "10",
+		"working_hours_per_week_min": "20",
+		"working_hours_per_week_max": "50",
+		"consecutive_working_days_per_week	min": "2",
+		"consecutive_working_days_per_week	max": "5",
+		"time_between_shifts_hours_min": "14",
+		"consecutive_rest_days_days_min": "2",
+		"task": "[ earliest from shift start | latest hrs from shift end | duration | units ]",
+		"break": "	6	7	30	minutes",
+		"break": "3	5	30	minutes",
+		"meal":  "4	6	60	minutes",
+		"training":	"8	10	60	minutes",
+		"onqueue": "0	10",
+		"break": "3	5	30	minutes",
+		"onqueue": "0	5		minutes",
+
+		"rule": " | name	| rule_unit	| rule_boundary	| rule_value ",
+
+		"break-length-minutes": "30",
+		"meal_length_minutes": "60",
+		"meal_time_time_min": "11:00",
+		"meal_time_time_max": "13:00"
+	]
+}

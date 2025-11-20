@@ -1,0 +1,17 @@
+[{
+        "customerId": 2847242818,
+        "wfmConfigId": "c1",
+        "scheduleRequestId": 279,
+        "staffingRequestId": 117,
+        "workgroupId": 141,
+        "workplanId": 113,
+        "workgroupName": "UDL WG 2",
+        "scheduleName": "UDL Schedule 19 June Test 1",
+        "quantile": "0.5",
+        "description": "",
+        "message": "",
+        "startTimestamp": "06/16/2023",
+        "endTimestamp": "06/25/2023",
+        "status": "in-progress",
+        "workplanName": "Test 101 - Unidata"
+    }]

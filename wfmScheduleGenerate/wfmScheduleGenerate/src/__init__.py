@@ -1,0 +1,4 @@
+from __future__ import absolute_import
+from src.constraint_constructor import WorkTime
+#from src.constraint_constructor import RuleParser
+from src.constraint_constructor import ConstraintConstructor

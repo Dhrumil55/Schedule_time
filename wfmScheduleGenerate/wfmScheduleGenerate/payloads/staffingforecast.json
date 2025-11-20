@@ -1,0 +1,19 @@
+[{
+	"wfmConfigId": "c1",
+	"staffingRequestId": 184,
+	"configId": "90fd867b-969d-44ec-aaaa-0ffed97aa839",
+	"staffingRequestName": "Arpan Test 1",
+	"staffingRequestDescription": "Arpan Test 1",
+	"startDate": "01\/23\/2023",
+	"endDate": "02\/11\/2023",
+	"serviceLevelId": 167,
+	"occupancy": 85,
+	"shrinkage": 15,
+	"status": "published",
+	"message": "glue job completed",
+	"createdTimestamp": "01\/23\/2023",
+	"createBy": "akumar+wfm@successkpi.com",
+	"updatedTimestamp": "01\/23\/2023",
+	"updatedBy": "akumar+wfm@successkpi.com",
+	"isNotified": true
+}]
